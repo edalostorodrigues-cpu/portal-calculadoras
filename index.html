@@ -1,7 +1,3 @@
-
-index.html
-100%
- 
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -65,7 +61,7 @@ index.html
                 <div class="space-y-4">
                     <div>
                         <label class="block text-sm font-semibold text-slate-700 mb-1">Salário Bruto Mensal (R$)</label>
-                        <input type="number" id="res-salario" placeholder="Ex: 3200.00" step="0.01" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                        <input type="text" inputmode="numeric" id="res-salario" placeholder="0,00" class="money-input w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
                     </div>
 
                     <div>
@@ -110,7 +106,7 @@ index.html
                         </div>
                         <div>
                             <label class="block text-sm font-semibold text-slate-700 mb-1">Saldo FGTS Estimado (R$)</label>
-                            <input type="number" id="res-fgts" placeholder="Opcional (para multa 40%)" class="w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                            <input type="text" inputmode="numeric" id="res-fgts" placeholder="0,00 (opcional)" class="money-input w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:ring-2 focus:ring-blue-600 focus:outline-none">
                         </div>
                     </div>
 
@@ -170,7 +166,7 @@ index.html
                 <div class="space-y-4">
                     <div>
                         <label class="block text-sm font-semibold text-slate-700 mb-1">Salário Bruto (R$)</label>
-                        <input type="number" id="fer-salario" placeholder="Ex: 3500.00" step="0.01" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                        <input type="text" inputmode="numeric" id="fer-salario" placeholder="0,00" class="money-input w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
                     </div>
                     <div>
                         <label class="block text-sm font-semibold text-slate-700 mb-1">Dias de Férias Gozados</label>
@@ -226,7 +222,7 @@ index.html
                 <div class="space-y-4">
                     <div>
                         <label class="block text-sm font-semibold text-slate-700 mb-1">Média dos últimos 3 salários brutos (R$)</label>
-                        <input type="number" id="seg-salario" placeholder="Ex: 2800.00" step="0.01" class="w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
+                        <input type="text" inputmode="numeric" id="seg-salario" placeholder="0,00" class="money-input w-full border border-slate-300 rounded-lg px-3.5 py-2.5 focus:ring-2 focus:ring-blue-600 focus:outline-none">
                     </div>
                     <div>
                         <label class="block text-sm font-semibold text-slate-700 mb-1">Quantas vezes já solicitou antes?</label>
@@ -253,321 +249,4 @@ index.html
             <div id="resultado-seguro" class="hidden mt-8 pt-6 border-t border-slate-200">
                 <div id="seg-box-resultado" class="p-5 rounded-lg bg-blue-50 border border-blue-200"></div>
             </div>
-        </section>
-
-        <!-- Espaço AdSense Meio (In-Article) -->
-        <div class="ad-slot w-full h-32 mb-8 rounded-lg no-print">
-            <!-- COLE AQUI O CÓDIGO DO BLOCO DE ANÚNCIO IN-ARTICLE DO ADSENSE -->
-            Publicidade
-        </div>
-
-        <!-- CONTEÚDO SEO PARA RANQUEAMENTO NO GOOGLE E APROVAÇÃO ADSENSE -->
-        <article class="bg-white rounded-xl shadow-sm border border-slate-200 p-6 space-y-4 text-slate-600 text-sm leading-relaxed no-print">
-            <h2 class="text-lg font-bold text-slate-900">Como funciona o cálculo da rescisão trabalhista na CLT?</h2>
-            <p>Quando ocorre o encerramento do contrato de trabalho, o empregador tem o prazo legal de até <strong>10 dias corridos</strong> após o término do contrato para efetuar o pagamento das verbas rescisórias e entregar os documentos para saque do FGTS e habilitação no Seguro-Desemprego.</p>
-            
-            <h3 class="text-base font-bold text-slate-800 pt-2">Principais verbas incluídas no cálculo</h3>
-            <ul class="list-disc pl-5 space-y-1">
-                <li><strong>Saldo de Salário:</strong> Equivalente aos dias efetivamente trabalhados no mês da demissão.</li>
-                <li><strong>Aviso Prévio Proporcional (Lei 12.506):</strong> Além dos 30 dias base, acrescentam-se 3 dias por cada ano completo trabalhado na mesma empresa, até o limite de 90 dias.</li>
-                <li><strong>13º Salário Proporcional:</strong> Corresponde a 1/12 avos por mês trabalhado no ano (fração igual ou superior a 15 dias conta como mês inteiro).</li>
-                <li><strong>Férias Vencidas e Proporcionais + 1/3 Constitucional:</strong> Acrescido sempre do terço constitucional garantido pela CLT.</li>
-                <li><strong>Multa de 40% do FGTS:</strong> Aplicada sobre o saldo total depositado durante o contrato nos casos de demissão sem justa causa.</li>
-            </ul>
-
-            <h3 class="text-base font-bold text-slate-800 pt-2">Descontos oficiais aplicados</h3>
-            <p>Sobre o saldo de salário e o 13º salário incidem as alíquotas progressivas da tabela vigente do <strong>INSS</strong> e do <strong>Imposto de Renda Retido na Fonte (IRRF)</strong>. Verbas indenizatórias, como férias indenizadas, aviso prévio indenizado e multa do FGTS, são isentas de descontos.</p>
-        </article>
-
-    </main>
-
-    <!-- Rodapé com Políticas (Obrigatório para Google AdSense) -->
-    <footer class="bg-slate-900 text-slate-400 text-xs py-8 mt-12 no-print">
-        <div class="max-w-5xl mx-auto px-4 flex flex-col sm:flex-row justify-between gap-4">
-            <div>
-                <p class="font-bold text-slate-200 mb-1">CalcTrabalhista 2026</p>
-                <p>Ferramenta gratuita de simulação financeira e trabalhista. Os resultados têm caráter informativo e estimativo.</p>
-            </div>
-            <div class="flex gap-4 items-center">
-                <button onclick="openModal('privacidade')" class="hover:text-white underline">Política de Privacidade</button>
-                <button onclick="openModal('termos')" class="hover:text-white underline">Termos de Uso</button>
-            </div>
-        </div>
-    </footer>
-
-    <!-- Modal Legal (Privacidade e Termos para AdSense) -->
-    <div id="legal-modal" class="hidden fixed inset-0 bg-black/60 flex items-center justify-center p-4 z-50 no-print">
-        <div class="bg-white rounded-xl max-w-lg w-full p-6 max-h-[80vh] overflow-y-auto">
-            <div class="flex justify-between items-center border-b pb-3 mb-4">
-                <h3 id="modal-title" class="font-bold text-lg text-slate-900">Política de Privacidade</h3>
-                <button onclick="closeModal()" class="text-slate-500 hover:text-slate-800 font-bold text-xl">&times;</button>
-            </div>
-            <div id="modal-content" class="text-sm text-slate-600 space-y-3"></div>
-        </div>
-    </div>
-
-    <script>
-        // Formatação BRL
-        const fmt = (v) => v.toLocaleString('pt-BR', { style: 'currency', currency: 'BRL' });
-
-        // Navegação entre abas
-        function switchTab(tab) {
-            ['rescisao', 'ferias', 'seguro'].forEach(t => {
-                document.getElementById('sec-' + t).classList.add('hidden');
-                const btn = document.getElementById('tab-' + t);
-                btn.classList.remove('bg-blue-700', 'text-white');
-                btn.classList.add('text-blue-100');
-            });
-            document.getElementById('sec-' + tab).classList.remove('hidden');
-            const active = document.getElementById('tab-' + tab);
-            active.classList.add('bg-blue-700', 'text-white');
-            active.classList.remove('text-blue-100');
-        }
-
-        // Cálculo INSS Progressivo
-        function calcINSS(base) {
-            if (base <= 0) return 0;
-            const faixas = [
-                { limite: 1518.00, aliq: 0.075 },
-                { limite: 2793.88, aliq: 0.09 },
-                { limite: 4190.83, aliq: 0.12 },
-                { limite: 8157.41, aliq: 0.14 }
-            ];
-            let imposto = 0, anterior = 0;
-            for (let f of faixas) {
-                if (base > anterior) {
-                    const teto = Math.min(base, f.limite);
-                    imposto += (teto - anterior) * f.aliq;
-                    anterior = f.limite;
-                }
-            }
-            return imposto;
-        }
-
-        // Cálculo IRRF
-        function calcIRRF(base) {
-            if (base <= 2259.20) return 0;
-            if (base <= 2826.65) return (base * 0.075) - 169.44;
-            if (base <= 3751.05) return (base * 0.15) - 381.44;
-            if (base <= 4664.68) return (base * 0.225) - 662.77;
-            return (base * 0.275) - 896.00;
-        }
-
-        // 1. RESCISÃO
-        function calcularRescisao() {
-            const salario = parseFloat(document.getElementById('res-salario').value);
-            const motivo = document.getElementById('res-motivo').value;
-            const admStr = document.getElementById('res-admissao').value;
-            const demStr = document.getElementById('res-demissao').value;
-            const aviso = document.getElementById('res-aviso').value;
-            const feriasVenc = document.getElementById('res-ferias-vencidas').value;
-            const saldoFgts = parseFloat(document.getElementById('res-fgts').value) || 0;
-
-            if (!salario || !admStr || !demStr) {
-                alert('Preencha o salário, a data de admissão e a data de demissão.');
-                return;
-            }
-
-            const adm = new Date(admStr + 'T00:00:00');
-            const dem = new Date(demStr + 'T00:00:00');
-            if (dem < adm) { alert('A data de demissão deve ser posterior à admissão.'); return; }
-
-            const anosCompletos = Math.floor((dem - adm) / (1000 * 60 * 60 * 24 * 365.25));
-            const diasTrabalhadosMes = dem.getDate();
-            const saldoSalario = (salario / 30) * Math.min(diasTrabalhadosMes, 30);
-
-            // Meses 13º no ano da demissão
-            let meses13 = dem.getMonth() + (diasTrabalhadosMes >= 15 ? 1 : 0);
-            if (adm.getFullYear() === dem.getFullYear()) {
-                meses13 = (dem.getMonth() - adm.getMonth()) + (diasTrabalhadosMes >= 15 ? 1 : 0);
-            }
-            meses13 = Math.max(0, Math.min(12, meses13));
-
-            // Meses férias proporcionais
-            let diffMeses = (dem.getFullYear() - adm.getFullYear()) * 12 + (dem.getMonth() - adm.getMonth());
-            if (dem.getDate() - adm.getDate() >= 15) diffMeses += 1;
-            const mesesFeriasProp = diffMeses % 12;
-
-            let linhas = [];
-            let proventos = 0, descontos = 0;
-
-            const addRow = (nome, ref, prov, desc) => {
-                proventos += prov;
-                descontos += desc;
-                linhas.push(`<tr>
-                    <td class="py-2.5 px-3 font-medium text-slate-800">${nome}</td>
-                    <td class="py-2.5 px-3 text-slate-500">${ref}</td>
-                    <td class="py-2.5 px-3 text-right text-emerald-700 font-semibold">${prov > 0 ? fmt(prov) : '-'}</td>
-                    <td class="py-2.5 px-3 text-right text-rose-600 font-semibold">${desc > 0 ? fmt(desc) : '-'}</td>
-                </tr>`);
-            };
-
-            // Saldo de salário (sempre devido)
-            addRow('Saldo de Salário', `${diasTrabalhadosMes} dias`, saldoSalario, 0);
-
-            // Aviso Prévio
-            let valorAviso = 0;
-            if (motivo === 'sem_justa_causa' && aviso === 'indenizado') {
-                const diasAviso = Math.min(90, 30 + (anosCompletos * 3));
-                valorAviso = (salario / 30) * diasAviso;
-                addRow('Aviso Prévio Indenizado', `${diasAviso} dias`, valorAviso, 0);
-            } else if (motivo === 'acordo' && aviso === 'indenizado') {
-                const diasAviso = Math.min(90, 30 + (anosCompletos * 3));
-                valorAviso = ((salario / 30) * diasAviso) / 2;
-                addRow('Aviso Prévio Indenizado (50%)', `${diasAviso} dias (metade)`, valorAviso, 0);
-            } else if (motivo === 'pedido_demissao' && aviso === 'nao_cumprido') {
-                addRow('Desconto Aviso Prévio não cumprido', '30 dias', 0, salario);
-            }
-
-            // 13º Proporcional
-            let valor13 = 0;
-            if (motivo !== 'justa_causa') {
-                valor13 = (salario / 12) * meses13;
-                if (valor13 > 0) addRow('13º Salário Proporcional', `${meses13}/12 avos`, valor13, 0);
-            }
-
-            // Férias Vencidas
-            if (feriasVenc === 'sim') {
-                addRow('Férias Vencidas', '12/12 avos', salario, 0);
-                addRow('1/3 Constitucional (Férias Vencidas)', '33,33%', salario / 3, 0);
-            }
-
-            // Férias Proporcionais
-            if (motivo !== 'justa_causa' && mesesFeriasProp > 0) {
-                const valFerias = (salario / 12) * mesesFeriasProp;
-                addRow('Férias Proporcionais', `${mesesFeriasProp}/12 avos`, valFerias, 0);
-                addRow('1/3 Constitucional (Férias Prop.)', '33,33%', valFerias / 3, 0);
-            }
-
-            // Descontos INSS e IRRF
-            const inssSalario = calcINSS(saldoSalario);
-            const inss13 = calcINSS(valor13);
-            if (inssSalario > 0) addRow('INSS sobre Saldo de Salário', 'Tabela 2026', 0, inssSalario);
-            if (inss13 > 0) addRow('INSS sobre 13º Salário', 'Tabela 2026', 0, inss13);
-
-            const irrfSalario = calcIRRF(saldoSalario - inssSalario);
-            const irrf13 = calcIRRF(valor13 - inss13);
-            if (irrfSalario > 0) addRow('IRRF sobre Salário', 'Tabela 2026', 0, irrfSalario);
-            if (irrf13 > 0) addRow('IRRF sobre 13º Salário', 'Tabela 2026', 0, irrf13);
-
-            document.getElementById('tabela-rescisao-corpo').innerHTML = linhas.join('');
-            document.getElementById('res-liquido-total').innerText = fmt(Math.max(0, proventos - descontos));
-
-            // FGTS
-            const fgtsBox = document.getElementById('res-fgts-box');
-            if ((motivo === 'sem_justa_causa' || motivo === 'acordo') && saldoFgts > 0) {
-                const multa = motivo === 'sem_justa_causa' ? saldoFgts * 0.40 : saldoFgts * 0.20;
-                const saque = motivo === 'sem_justa_causa' ? saldoFgts + multa : (saldoFgts * 0.80) + multa;
-                document.getElementById('res-fgts-total').innerText = fmt(saque) + (motivo === 'sem_justa_causa' ? ' (100% + Multa 40%)' : ' (80% + Multa 20%)');
-                fgtsBox.classList.remove('hidden');
-            } else {
-                fgtsBox.classList.add('hidden');
-            }
-
-            document.getElementById('resultado-rescisao').classList.remove('hidden');
-        }
-
-        // 2. FÉRIAS
-        function calcularFerias() {
-            const salario = parseFloat(document.getElementById('fer-salario').value);
-            const dias = parseInt(document.getElementById('fer-dias').value);
-            const abono = document.getElementById('fer-abono').value;
-            const adiantar13 = document.getElementById('fer-13').value;
-
-            if (!salario) { alert('Informe o salário bruto.'); return; }
-
-            const valFerias = (salario / 30) * dias;
-            const tercoFerias = valFerias / 3;
-            const baseTributavel = valFerias + tercoFerias;
-
-            const valAbono = abono === 'sim' ? (salario / 30) * 10 : 0;
-            const tercoAbono = valAbono / 3;
-            const val13 = adiantar13 === 'sim' ? salario / 2 : 0;
-
-            const inss = calcINSS(baseTributavel);
-            const irrf = calcIRRF(baseTributavel - inss);
-
-            const liquido = baseTributavel + valAbono + tercoAbono + val13 - inss - irrf;
-
-            document.getElementById('tabela-ferias-box').innerHTML = `
-                <div class="flex justify-between py-1.5 border-b"><span>Férias (${dias} dias):</span><span class="font-semibold text-emerald-700">+ ${fmt(valFerias)}</span></div>
-                <div class="flex justify-between py-1.5 border-b"><span>Adicional 1/3 Constitucional:</span><span class="font-semibold text-emerald-700">+ ${fmt(tercoFerias)}</span></div>
-                ${valAbono > 0 ? `<div class="flex justify-between py-1.5 border-b"><span>Abono Pecuniário (10 dias + 1/3 isentos):</span><span class="font-semibold text-emerald-700">+ ${fmt(valAbono + tercoAbono)}</span></div>` : ''}
-                ${val13 > 0 ? `<div class="flex justify-between py-1.5 border-b"><span>Adiantamento 1ª Parcela 13º:</span><span class="font-semibold text-emerald-700">+ ${fmt(val13)}</span></div>` : ''}
-                <div class="flex justify-between py-1.5 border-b"><span>Desconto INSS:</span><span class="font-semibold text-rose-600">- ${fmt(inss)}</span></div>
-                <div class="flex justify-between py-1.5 border-b"><span>Desconto IRRF:</span><span class="font-semibold text-rose-600">- ${fmt(irrf)}</span></div>
-            `;
-            document.getElementById('fer-liquido-total').innerText = fmt(liquido);
-            document.getElementById('resultado-ferias').classList.remove('hidden');
-        }
-
-        // 3. SEGURO DESEMPREGO
-        function calcularSeguro() {
-            const media = parseFloat(document.getElementById('seg-salario').value);
-            const vezes = parseInt(document.getElementById('seg-vezes').value);
-            const meses = parseInt(document.getElementById('seg-meses').value);
-
-            if (!media || !meses) { alert('Preencha a média salarial e os meses trabalhados.'); return; }
-
-            let parcelas = 0;
-            if (vezes === 1) {
-                if (meses >= 24) parcelas = 5;
-                else if (meses >= 12) parcelas = 4;
-            } else if (vezes === 2) {
-                if (meses >= 24) parcelas = 5;
-                else if (meses >= 12) parcelas = 4;
-                else if (meses >= 9) parcelas = 3;
-            } else {
-                if (meses >= 24) parcelas = 5;
-                else if (meses >= 12) parcelas = 4;
-                else if (meses >= 6) parcelas = 3;
-            }
-
-            const box = document.getElementById('seg-box-resultado');
-            if (parcelas === 0) {
-                box.innerHTML = `<p class="font-bold text-rose-700">Tempo mínimo não atingido para esta solicitação.</p><p class="text-xs text-slate-600 mt-1">Para a ${vezes}ª solicitação, é necessário comprovar mais meses trabalhados nos últimos 36 meses.</p>`;
-            } else {
-                // Cálculo faixas Seguro-Desemprego
-                let valorParcela = 0;
-                const faixa1 = 2138.76;
-                const faixa2 = 3564.96;
-                const teto = 2424.11;
-                const piso = 1518.00;
-
-                if (media <= faixa1) valorParcela = media * 0.80;
-                else if (media <= faixa2) valorParcela = 1711.01 + ((media - faixa1) * 0.50);
-                else valorParcela = teto;
-
-                valorParcela = Math.max(piso, Math.min(teto, valorParcela));
-
-                box.innerHTML = `
-                    <div class="flex flex-col sm:flex-row justify-between items-center gap-4">
-                        <div>
-                            <span class="text-xs uppercase font-bold text-blue-700">Você tem direito a</span>
-                            <p class="text-2xl font-extrabold text-blue-950">${parcelas} parcelas de ${fmt(valorParcela)}</p>
-                            <p class="text-xs text-slate-600 mt-1">Total acumulado do benefício: <strong>${fmt(parcelas * valorParcela)}</strong></p>
-                        </div>
-                    </div>
-                `;
-            }
-            document.getElementById('resultado-seguro').classList.remove('hidden');
-        }
-
-        // Modal Legal
-        function openModal(type) {
-            const title = document.getElementById('modal-title');
-            const content = document.getElementById('modal-content');
-            if (type === 'privacidade') {
-                title.innerText = 'Política de Privacidade';
-                content.innerHTML = '<p>Este site utiliza cookies e tecnologias semelhantes (como o Google AdSense) para exibir anúncios relevantes aos visitantes.</p><p>Nenhum dado financeiro ou trabalhista digitado nas calculadoras é armazenado em nossos servidores: todos os cálculos ocorrem localmente no navegador do usuário.</p>';
-            } else {
-                title.innerText = 'Termos de Uso';
-                content.innerHTML = '<p>As ferramentas disponibilizadas têm caráter exclusivamente informativo e educacional, não substituindo o cálculo oficial emitido por contador ou departamento pessoal.</p>';
-            }
-            document.getElementById('legal-modal').classList.remove('hidden');
-        }
-        function closeModal() { document.getElementById('legal-modal').classList.add('hidden'); }
-    </script>
-</body>
-</html>
-Exibindo index.html…
+        </section
